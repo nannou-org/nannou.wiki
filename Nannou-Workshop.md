@@ -1,9 +1,6 @@
 # Introduction
 The [Nannou Creative Coding Framework](http://nannou.cc/) is a collection of code aimed at making it easy for artists to express themselves with simple, fast, reliable, portable code. Whether working on a 12-month laser installation or a 5 minute sketch, this framework aims to give artists easy access to the tools they need. Nannou was created by [MindBuffer](https://www.mindbuffer.net/) for this purpose and released as open source in the hope it can be useful to other artists and technologists. 
 
-## Getting Started
-
-
 ## Topics Covered in this Workshop
 ### Basic
 - Brief overview or Rust, goals, benefits and differences to other languages 
@@ -13,6 +10,7 @@ The [Nannou Creative Coding Framework](http://nannou.cc/) is a collection of cod
 - Void and return functions 
 - Rust documentation 
 - Cargo doc for automatically generating documentation for your project 
+- Examples for graphics, audio, communication (OSC, Artnet), gui 
 
 ### Advanced: 
 - Types and Modules 
@@ -23,6 +21,8 @@ The [Nannou Creative Coding Framework](http://nannou.cc/) is a collection of cod
 - Advanced graphics (Shaders, FBOs, Vulkan, GP-GPU, RLSL)  
 - Gantz Graph 
 - User Interface builder 
+
+## Getting Started
 
 ## Examples
 - Nannou new 
