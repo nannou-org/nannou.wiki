@@ -1,0 +1,43 @@
+# Nannou Workshop
+The [Nannou Creative Coding Framework](http://nannou.cc/) is a collection of code aimed at making it easy for artists to express themselves with simple, fast, reliable, portable code. Whether working on a 12-month laser installation or a 5 minute sketch, this framework aims to give artists easy access to the tools they need. Nannou was created by [MindBuffer](https://www.mindbuffer.net/) for this purpose and released as open source in the hope it can be useful to other artists and technologists. 
+
+Topics to Cover:
+- Brief overview or Rust, goals, benefits and differences to other languages 
+- Write up a Wiki with links to VS-Code and the correct plugins to use for Rust 
+- Cargo and Crates.io 
+- Basic rust primitives 
+- Void and return functions 
+- Rust documentation 
+- Cargo doc for automatically generating documentation for your project 
+
+Examples:
+- Nannou new 
+- Simple draw
+- Builder patterns 
+- Events and how the Nannou Model compares to openFrameworks / Processing 
+- Simple Audio 
+- Simple Gui
+- Simple OSC communication 
+- Artnet to Capture 
+- Etherdream and Laser output  
+- Nature of Code examples (go through some examples with the Processing code side by side) 
+- Generative Gestaltung 
+
+
+## Further Resources:
+- [Rust by Example](https://rustbyexample.com/)
+- [Porting C++ projects to Rust GitHub Book](https://locka99.gitbooks.io/a-guide-to-porting-c-to-rust/content/)
+- [Official Rust Book](https://doc.rust-lang.org/book/second-edition/index.html)
+- [Udemy Rust Course](https://www.udemy.com/rust-lang/)  (paid)
+- [Nannou Website](nannou.cc)
+- [Nannou Forum](forum.nannou.cc) 
+
+Advanced: 
+- Types and Modules 
+- Safety and Immutability by default 
+- Generating FFI code to link C++ libraries 
+
+Upcoming Nannou Development:
+- Advanced graphics (Shaders, FBOs, Vulkan, GP-GPU, RLSL)  
+- Gantz Graph 
+- User Interface builder 
