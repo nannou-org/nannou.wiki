@@ -29,8 +29,8 @@ Examples:
 - [Porting C++ projects to Rust GitHub Book](https://locka99.gitbooks.io/a-guide-to-porting-c-to-rust/content/)
 - [Official Rust Book](https://doc.rust-lang.org/book/second-edition/index.html)
 - [Udemy Rust Course](https://www.udemy.com/rust-lang/)  (paid)
-- [Nannou Website](nannou.cc)
-- [Nannou Forum](forum.nannou.cc) 
+- [Nannou Website](https://nannou.cc)
+- [Nannou Forum](https://forum.nannou.cc) 
 
 Advanced: 
 - Types and Modules 
