@@ -39,6 +39,16 @@ We recommend using VS-Code as your editor and IDE for Nannou development. Curren
 3. Open a Nannou project (File > Open Folder...). Open the folder for the whole project (i.e., the folder containing 'Cargo.toml'), not the 'src' folder.
 4. Click on the 'view' menu and select 'integrated terminal' 
 
+### Other IDE's
+Although we recommend VS-Code, it is also possible to configure the following development environments. 
+1. [Sublime Text](https://packagecontrol.io/packages/Rust%20Enhanced) 
+2. [Atom](https://atom.io/packages/language-rust)
+3. [Intellij IDEA](https://intellij-rust.github.io)
+4. [Vim](https://github.com/rust-lang/rust.vim) 
+5. [Emacs](https://github.com/rust-lang/rust-mode) 
+6. [Visual Studio](https://github.com/PistonDevelopers/VisualRust)
+7. [Eclipse](https://github.com/RustDT/RustDT) (No longer maintained) 
+
 ## Examples
 - Nannou new 
 - Simple draw
