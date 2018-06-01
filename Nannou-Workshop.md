@@ -23,6 +23,15 @@ The [Nannou Creative Coding Framework](http://nannou.cc/) is a collection of cod
 - User Interface builder 
 
 ## Getting Started
+Nannou is built using the Rust programming language. Thus, the first step is to download and install Rustup on your machine. To do so, open up the terminal, copy and paste the below text into the terminal and hit enter. 
+'''
+curl https://sh.rustup.rs -sSf | sh
+'''
+
+We recommend using VS-Code as your editor and IDE for Nannou development. Currently it seems to have the best support for the Rust language including syntax highlighting, auto-complete and code formatting etc... It also comes with a handy integrated unix terminal and file navigation system.  Below are steps we recommend for getting started with Nannou development using VS-Code.
+
+1. Download VS-Code for your OS. 
+2.  
 
 ## Examples
 - Nannou new 
