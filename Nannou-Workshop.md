@@ -31,8 +31,9 @@ Please see [this link](https://www.rust-lang.org/en-US/install.html) if you woul
 
 We recommend using VS-Code as your editor and IDE for Nannou development. Currently it seems to have the best support for the Rust language including syntax highlighting, auto-complete and code formatting etc... It also comes with a handy integrated unix terminal and file navigation system.  Below are steps we recommend for getting started with Nannou development using VS-Code.
 
-1. Download VS-Code for your OS. 
-2.  
+1. [Download VS-Code](https://code.visualstudio.com/download) for your OS. 
+2. [Install RLS](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust) plugin for VS-Code
+3. Open a Nannou project (File > Open Folder...). Open the folder for the whole project (i.e., the folder containing 'Cargo.toml'), not the 'src' folder.
 
 ## Examples
 - Nannou new 
