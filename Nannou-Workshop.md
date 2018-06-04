@@ -1,6 +1,30 @@
 # Introduction
 The [Nannou Creative Coding Framework](http://nannou.cc/) is a collection of code aimed at making it easy for artists to express themselves with simple, fast, reliable, portable code. Whether working on a 12-month laser installation or a 5 minute sketch, this framework aims to give artists easy access to the tools they need. Nannou was created by [MindBuffer](https://www.mindbuffer.net/) for this purpose and released as open source in the hope it can be useful to other artists and technologists. 
 
+## Why Rust?
+
+Rust is a language that is both highly expressive and blazingly fast. Here are
+some of the reasons why we choose to use it:
+
+- **Super fast**, as in [C and
+  C++ fast](https://benchmarksgame.alioth.debian.org/u64q/compare.php?lang=rust&lang2=gpp).
+- [**A standard package manager**](https://crates.io/) that makes it very
+  easy to handle dependencies and share your own projects in seconds.
+- **Highly portable.** Easily build for MacOS, Linux, Windows, Android, iOS and
+  [so many others](https://forge.rust-lang.org/platform-support.html).
+- **No header files** (and no weird linking errors).
+- **Sum Types and Pattern Matching** (and no `NULL`).
+- **Local type inference**. Only write types where it matters, no need to repeat
+  yourself.
+- A more modern, **ƒunctional and expressive style**.
+- **Memory safe and data-race-free!** Get your ideas down without the fear of
+  creating pointer spaghetti or segfault time-sinks.
+- **Immutability by default.** Easily distinguish between variables that can
+  change and those that can't at a glance.
+- **Module system** resulting in very clean and concise name spaces.
+- One of the kindest internet communities we've come across (please visit
+  mozilla's #rust or /r/rust if you're starting out and need any pointers)
+
 ## Topics Covered in this Workshop
 ### Basic
 - Brief overview or Rust, goals, benefits and differences to other languages 
@@ -16,6 +40,7 @@ The [Nannou Creative Coding Framework](http://nannou.cc/) is a collection of cod
 - Types and Modules 
 - Safety and Immutability by default 
 - Generating FFI code to link C++ libraries 
+- Cross compilation
 
 ### Upcoming Nannou Development:
 - Advanced graphics (Shaders, FBOs, Vulkan, GP-GPU, RLSL)  
