@@ -75,17 +75,22 @@ Although we recommend VS-Code, it is also possible to configure the following de
 7. [Eclipse](https://github.com/RustDT/RustDT) (No longer maintained) 
 
 ## Examples
-- Nannou new 
+- Basics folder examples
+- Events and how the Nannou Model compares to openFrameworks / Processing 
 - Simple draw
 - Builder patterns 
-- Events and how the Nannou Model compares to openFrameworks / Processing 
-- Simple Audio 
 - Simple Gui
+- Simple Audio 
 - Simple OSC communication 
-- Artnet to Capture 
-- Etherdream and Laser output  
 - Nature of Code examples (go through some examples with the Processing code side by side) 
 - Generative Gestaltung 
+- Etherdream and Laser output  
+- Nannou new 
+- Artnet to Capture 
+---- Everyone make a basic patch -----
+- FFI
+- Demo (Audio Server, Jen) 
+
 
 
 
